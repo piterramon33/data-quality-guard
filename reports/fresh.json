@@ -1,0 +1,281 @@
+{
+ "column_renamed": [
+  {
+   "severity": 1,
+   "batches": 200,
+   "blocked": 200,
+   "blocked_right_reason": 200,
+   "warned": 0
+  }
+ ],
+ "columns_swapped": [
+  {
+   "severity": 0.01,
+   "batches": 200,
+   "blocked": 190,
+   "blocked_right_reason": 190,
+   "warned": 3
+  },
+  {
+   "severity": 0.03,
+   "batches": 200,
+   "blocked": 200,
+   "blocked_right_reason": 200,
+   "warned": 0
+  },
+  {
+   "severity": 0.1,
+   "batches": 200,
+   "blocked": 200,
+   "blocked_right_reason": 200,
+   "warned": 0
+  },
+  {
+   "severity": 0.3,
+   "batches": 200,
+   "blocked": 200,
+   "blocked_right_reason": 200,
+   "warned": 0
+  }
+ ],
+ "category_case": [
+  {
+   "severity": 0.01,
+   "batches": 200,
+   "blocked": 193,
+   "blocked_right_reason": 193,
+   "warned": 2
+  },
+  {
+   "severity": 0.03,
+   "batches": 200,
+   "blocked": 200,
+   "blocked_right_reason": 200,
+   "warned": 0
+  },
+  {
+   "severity": 0.1,
+   "batches": 200,
+   "blocked": 200,
+   "blocked_right_reason": 200,
+   "warned": 0
+  },
+  {
+   "severity": 0.3,
+   "batches": 200,
+   "blocked": 200,
+   "blocked_right_reason": 200,
+   "warned": 0
+  }
+ ],
+ "date_format": [
+  {
+   "severity": 0.01,
+   "batches": 200,
+   "blocked": 193,
+   "blocked_right_reason": 193,
+   "warned": 2
+  },
+  {
+   "severity": 0.03,
+   "batches": 200,
+   "blocked": 200,
+   "blocked_right_reason": 200,
+   "warned": 0
+  },
+  {
+   "severity": 0.1,
+   "batches": 200,
+   "blocked": 200,
+   "blocked_right_reason": 200,
+   "warned": 0
+  },
+  {
+   "severity": 0.3,
+   "batches": 200,
+   "blocked": 200,
+   "blocked_right_reason": 200,
+   "warned": 0
+  }
+ ],
+ "truncated_email": [
+  {
+   "severity": 0.01,
+   "batches": 200,
+   "blocked": 189,
+   "blocked_right_reason": 189,
+   "warned": 3
+  },
+  {
+   "severity": 0.03,
+   "batches": 200,
+   "blocked": 200,
+   "blocked_right_reason": 200,
+   "warned": 0
+  },
+  {
+   "severity": 0.1,
+   "batches": 200,
+   "blocked": 200,
+   "blocked_right_reason": 200,
+   "warned": 0
+  },
+  {
+   "severity": 0.3,
+   "batches": 200,
+   "blocked": 200,
+   "blocked_right_reason": 200,
+   "warned": 0
+  }
+ ],
+ "negative_amounts": [
+  {
+   "severity": 0.01,
+   "batches": 200,
+   "blocked": 195,
+   "blocked_right_reason": 195,
+   "warned": 1
+  },
+  {
+   "severity": 0.03,
+   "batches": 200,
+   "blocked": 200,
+   "blocked_right_reason": 200,
+   "warned": 0
+  },
+  {
+   "severity": 0.1,
+   "batches": 200,
+   "blocked": 200,
+   "blocked_right_reason": 200,
+   "warned": 0
+  },
+  {
+   "severity": 0.3,
+   "batches": 200,
+   "blocked": 200,
+   "blocked_right_reason": 200,
+   "warned": 0
+  }
+ ],
+ "channel_mix_shift": [
+  {
+   "severity": 0.05,
+   "batches": 200,
+   "blocked": 0,
+   "blocked_right_reason": 0,
+   "warned": 29
+  },
+  {
+   "severity": 0.1,
+   "batches": 200,
+   "blocked": 0,
+   "blocked_right_reason": 0,
+   "warned": 30
+  },
+  {
+   "severity": 0.2,
+   "batches": 200,
+   "blocked": 7,
+   "blocked_right_reason": 7,
+   "warned": 50
+  },
+  {
+   "severity": 0.4,
+   "batches": 200,
+   "blocked": 199,
+   "blocked_right_reason": 199,
+   "warned": 1
+  }
+ ],
+ "future_dates": [
+  {
+   "severity": 0.01,
+   "batches": 200,
+   "blocked": 193,
+   "blocked_right_reason": 193,
+   "warned": 2
+  },
+  {
+   "severity": 0.03,
+   "batches": 200,
+   "blocked": 200,
+   "blocked_right_reason": 200,
+   "warned": 0
+  },
+  {
+   "severity": 0.1,
+   "batches": 200,
+   "blocked": 200,
+   "blocked_right_reason": 200,
+   "warned": 0
+  },
+  {
+   "severity": 0.3,
+   "batches": 200,
+   "blocked": 200,
+   "blocked_right_reason": 200,
+   "warned": 0
+  }
+ ],
+ "near_duplicates": [
+  {
+   "severity": 0.01,
+   "batches": 200,
+   "blocked": 0,
+   "blocked_right_reason": 0,
+   "warned": 30
+  },
+  {
+   "severity": 0.03,
+   "batches": 200,
+   "blocked": 0,
+   "blocked_right_reason": 0,
+   "warned": 32
+  },
+  {
+   "severity": 0.1,
+   "batches": 200,
+   "blocked": 8,
+   "blocked_right_reason": 0,
+   "warned": 73
+  },
+  {
+   "severity": 0.3,
+   "batches": 200,
+   "blocked": 128,
+   "blocked_right_reason": 0,
+   "warned": 55
+  }
+ ],
+ "inconsistent_total": [
+  {
+   "severity": 0.01,
+   "batches": 200,
+   "blocked": 0,
+   "blocked_right_reason": 0,
+   "warned": 27
+  },
+  {
+   "severity": 0.03,
+   "batches": 200,
+   "blocked": 0,
+   "blocked_right_reason": 0,
+   "warned": 27
+  },
+  {
+   "severity": 0.1,
+   "batches": 200,
+   "blocked": 0,
+   "blocked_right_reason": 0,
+   "warned": 27
+  },
+  {
+   "severity": 0.3,
+   "batches": 200,
+   "blocked": 0,
+   "blocked_right_reason": 0,
+   "warned": 27
+  }
+ ]
+}

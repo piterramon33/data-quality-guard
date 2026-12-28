@@ -1,0 +1,30 @@
+| error | severity | blocked | blocked for the right reason | warned only |
+|---|---|---|---|---|
+| null_spike | 0.01 | 0% ± 1 | 0% ± 1 | 18% ± 5 |
+| null_spike | 0.03 | 16% ± 5 | 16% ± 5 | 56% ± 7 |
+| null_spike | 0.1 | 100% ± 1 | 100% ± 1 | 0% ± 1 |
+| null_spike | 0.3 | 100% ± 1 | 100% ± 1 | 0% ± 1 |
+| unit_change | 1.1 | 10% ± 4 | 10% ± 4 | 66% ± 6 |
+| unit_change | 2.0 | 100% ± 1 | 100% ± 1 | 0% ± 1 |
+| unit_change | 10.0 | 100% ± 1 | 100% ± 1 | 0% ± 1 |
+| unit_change | 100.0 | 100% ± 1 | 100% ± 1 | 0% ± 1 |
+| duplicate_rows | 0.01 | 100% ± 1 | 100% ± 1 | 0% ± 1 |
+| duplicate_rows | 0.03 | 100% ± 1 | 100% ± 1 | 0% ± 1 |
+| duplicate_rows | 0.1 | 100% ± 1 | 100% ± 1 | 0% ± 1 |
+| duplicate_rows | 0.3 | 100% ± 1 | 100% ± 1 | 0% ± 1 |
+| new_category | 0.01 | 96% ± 3 | 96% ± 3 | 1% ± 2 |
+| new_category | 0.03 | 100% ± 1 | 100% ± 1 | 0% ± 1 |
+| new_category | 0.1 | 100% ± 1 | 100% ± 1 | 0% ± 1 |
+| new_category | 0.3 | 100% ± 1 | 100% ± 1 | 0% ± 1 |
+| volume_drop | 0.1 | 4% ± 3 | 4% ± 3 | 31% ± 6 |
+| volume_drop | 0.3 | 86% ± 5 | 86% ± 5 | 14% ± 5 |
+| volume_drop | 0.5 | 100% ± 1 | 100% ± 1 | 0% ± 1 |
+| volume_drop | 0.8 | 100% ± 1 | 100% ± 1 | 0% ± 1 |
+| type_break | 0.01 | 96% ± 3 | 96% ± 3 | 1% ± 2 |
+| type_break | 0.03 | 100% ± 1 | 100% ± 1 | 0% ± 1 |
+| type_break | 0.1 | 100% ± 1 | 100% ± 1 | 0% ± 1 |
+| type_break | 0.3 | 100% ± 1 | 100% ± 1 | 0% ± 1 |
+| stale_dates | 0.01 | 96% ± 3 | 96% ± 3 | 1% ± 2 |
+| stale_dates | 0.03 | 100% ± 1 | 100% ± 1 | 0% ± 1 |
+| stale_dates | 0.1 | 100% ± 1 | 100% ± 1 | 0% ± 1 |
+| stale_dates | 0.3 | 100% ± 1 | 100% ± 1 | 0% ± 1 |

@@ -1,0 +1,36 @@
+{
+ "all_checks": {
+  "null_spike": 100,
+  "unit_change": 100,
+  "duplicate_rows": 100,
+  "new_category": 100,
+  "volume_drop": 100,
+  "type_break": 100,
+  "stale_dates": 100
+ },
+ "batches": 100,
+ "without": {
+  "missing_column": {},
+  "parse": {
+   "type_break": 0
+  },
+  "nulls": {
+   "null_spike": 0
+  },
+  "range": {},
+  "shift": {},
+  "unknown": {
+   "new_category": 0
+  },
+  "mix": {},
+  "shape": {},
+  "duplicate_key": {},
+  "duplicate_rows": {},
+  "dates": {
+   "stale_dates": 0
+  },
+  "volume": {
+   "volume_drop": 0
+  }
+ }
+}

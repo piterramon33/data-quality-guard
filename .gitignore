@@ -7,3 +7,5 @@ dist/
 uv.lock
 .claude/
 out/
+reports_*.log
+profile.json

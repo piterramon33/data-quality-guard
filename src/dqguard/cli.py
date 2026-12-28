@@ -73,6 +73,8 @@ def cmd_evaluate(args) -> int:
             "first 4 weeks after the history": evaluate.false_alarms(profile, 0),
             "3 months later, same profile": evaluate.false_alarms(profile, 90),
             "6 months later, same profile": evaluate.false_alarms(profile, 180),
+            "6 months later, profile relearned on the 8 weeks before": evaluate.false_alarms(
+                guard.learn(samples.make_batches(samples.EPOCH + timedelta(days=180), 56, seed=1)), 180),
         }
         text = evaluate.false_alarm_table(rows)
         data = rows

@@ -20,11 +20,15 @@ from .errors import DEV_ERRORS
 
 
 def margin(k: int, n: int) -> float:
-    """95% margin of error of a rate, in percentage points."""
+    """Half-width of the 95% Wilson interval of a rate, in percentage points.
+
+    Unlike the plain normal formula, it does not shrink to zero at 0% or 100%.
+    """
     if n == 0:
         return 0.0
+    z = 1.96
     p = k / n
-    return 100 * 1.96 * math.sqrt(max(p * (1 - p), 1 / n**2) / n)
+    return 100 * z * math.sqrt(p * (1 - p) / n + z * z / (4 * n * n)) / (1 + z * z / n)
 
 
 def clean_pool(start_offset: int, days: int, seeds: int, first_seed: int = 1000):

@@ -1,0 +1,52 @@
+{
+ "first 4 weeks after the history": {
+  "batches": 280,
+  "pass": 240,
+  "warn": 37,
+  "block": 3,
+  "blocked_by": {
+   "__volume__/volume": 2,
+   "amount/range": 1
+  }
+ },
+ "3 months later, same profile": {
+  "batches": 280,
+  "pass": 43,
+  "warn": 204,
+  "block": 33,
+  "blocked_by": {
+   "amount/shift": 15,
+   "unit_price/shift": 11,
+   "unit_price/range": 6,
+   "amount/range": 3,
+   "email/nulls": 2,
+   "__volume__/volume": 1,
+   "country/mix": 1,
+   "quantity/shift": 1
+  }
+ },
+ "6 months later, same profile": {
+  "batches": 280,
+  "pass": 0,
+  "warn": 31,
+  "block": 249,
+  "blocked_by": {
+   "unit_price/shift": 245,
+   "amount/shift": 207,
+   "unit_price/range": 14,
+   "amount/range": 13,
+   "country/mix": 1,
+   "__volume__/volume": 1
+  }
+ },
+ "6 months later, profile relearned on the 8 weeks before": {
+  "batches": 280,
+  "pass": 233,
+  "warn": 42,
+  "block": 5,
+  "blocked_by": {
+   "country/mix": 3,
+   "email/nulls": 2
+  }
+ }
+}

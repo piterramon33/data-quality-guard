@@ -85,3 +85,16 @@ def test_learn_needs_two_weeks():
 def test_shape():
     assert guard.shape("juan.perez12@gmail.com") == "a.a9@a.a"
     assert guard.shape("ORD-01000001") == "a-9"
+
+
+def test_fresh_errors_run_and_the_expected_misses_stay_documented(profile, fresh):
+    from dqguard.fresh_errors import FRESH_ERRORS
+
+    rng = np.random.default_rng(1)
+    for name, (func, levels, targets) in FRESH_ERRORS.items():
+        report = guard.check(func(fresh[0], rng, levels[-1]), profile)
+        right = any(a.level == "block" and a.column in targets for a in report.alerts)
+        if name in ("near_duplicates", "inconsistent_total"):
+            assert not right, name  # blind spots named in the README
+        else:
+            assert right, name

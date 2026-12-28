@@ -1,0 +1,27 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "data-quality-guard"
+version = "0.1.0"
+description = "Learns what a normal data batch looks like from clean history and blocks bad batches before they load, with a plain reason for each alert. Measured on planted errors, including error types held out until the code was frozen."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "piterramon33" }]
+requires-python = ">=3.11"
+keywords = ["data-quality", "data-validation", "etl", "data-pipelines", "anomaly-detection"]
+dependencies = ["numpy>=1.26"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+dqguard = "dqguard.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/dqguard"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

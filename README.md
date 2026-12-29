@@ -59,8 +59,12 @@ batch would count as a catch.
 ### The freeze
 
 The checks and thresholds were committed in `911f6bb` before the held-out error
-types existed. The held-out types were then written in `425df8f` and measured
-once. No threshold changed after that. One change came later, in the reports
+types were coded. The held-out types were then written in `425df8f` and measured
+once. No threshold changed after that.
+
+The freeze has one limit: the ideas behind most held-out types were listed in
+the design notes before the checks were written. What was frozen first is the
+code, not the knowledge that these errors exist. One change came later, in the reports
 only: the margin of error now uses the Wilson interval. The old formula showed
 "± 0" at 0% and 100%.
 
@@ -122,8 +126,9 @@ These use mechanisms the dev set does not have.
 | **near_duplicates**: retries with a new order_id | 1%, 3%, 10%, 30% | **0% at every level** |
 | **inconsistent_total**: amount ≠ qty × price × (1 − discount) | 1%, 3%, 10%, 30% | **0% at every level** |
 
-Seven of the ten held-out types are caught by checks that were never told about
-them, mostly by the type, pattern and category checks. Three are not:
+Seven of the ten held-out types are caught by checks that were never coded or
+tuned against them, mostly by the type, pattern and category checks. Three are
+not:
 
 - **Channel mix.** A shift is caught only when it is large. Weekends already move
   the mix (more store sales), so the limit learned from history is loose. A
